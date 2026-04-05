@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+
+  background: url("./assets/squid.jpg") center/cover;
+
+
+  color: white;
+}
+
+.game-container {
+  height: 100vh;
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.game-card {
+  background: #000000;
+  padding: 40px 60px;
+  border: 2px solid #771671;
+  border-radius: 15px;
+
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  
+  
+  width: 350px;
+  transition: transform 0.3s ease;
+}
+
+.game-card:hover {
+  transform: scale(1.05);
+}
+
+h1 {
+  margin-bottom: 20px;
+
+  font-size: 1.8rem;
+  color: #dd1ed0;
+}
+
+.message {
+
+  margin-bottom: 20px;
+  
+  font-size: 1rem;
+}
+
+input {
+  padding: 10px;
+  width: 70%;
+  border: none;
+  
+  
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: none;
+
+  box-shadow: 0 0 10px #00ffcc;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  
+  background: #00ffcc;
+  
+  color: #121212;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  box-shadow: 0 0 20px #00ffcc;
+}
+
+button:disabled {
+  
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.restart {
+  background: #dd1ed0;
+  color: white;
+}
+
+.restart:hover {
+  box-shadow: 0 0 20px #ff3d3d;
+}
+
+.attempts {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #d82ed3;
+}
